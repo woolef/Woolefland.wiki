@@ -1,6 +1,6 @@
 Welcome to the Woolefland wiki!
 
-# This is an introduction to the Weather API.
+# Introduction
 
 We will review:
 * windspeed
